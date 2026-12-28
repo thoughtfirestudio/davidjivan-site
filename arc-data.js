@@ -5,7 +5,7 @@ window.ARC = {
   "title": "From Storm God to Cosmic Christ",
   "subtitle": "A Complete Intellectual History of Yahweh and His Transformation into the God of Christianity",
   "version": "6.0",
-  "last_updated": "2026-10-13",
+  "last_updated": "2026-12-27",
   "description": "This arc traces the evolution of Yahweh from a southern desert storm-god worshipped by semi-nomadic pastoralists to the cosmic Christ of Christian orthodoxy, through centuries of cultural interaction, theological reflection, political struggle, and synthesis. It incorporates archaeological evidence, prophetic scholarship, mystical practices, the Logos, the Two Powers tradition, Paul's Pharisaic mysticism, the resurrection traditions, the prophetic cultures of the ancient Near East, Paul's third heaven ascent, the archaeological reality of Manasseh's Judah, the role of Ezra in forging post-exilic Jewish identity, the inclusion of Elijah and the northern prophetic tradition, the Pan-Israelite idea born from the Assyrian destruction, and the Mesha Stele's independent confirmation of Yahweh as Israel's god by the ninth century BCE.",
   "author": {
     "name": "David Jivan",
@@ -224,17 +224,19 @@ window.ARC = {
         {
           "id": "4.2",
           "title": "Yahweh Enters the Canaanite Pantheon",
-          "content": "A much-discussed reading of Deuteronomy 32:8-9 (following 4QDeut-j) holds that Yahweh entered the Canaanite pantheon as one of El's sons, assigned to Israel as his inheritance. Whether El and Yahweh were originally distinct deities is itself disputed. Psalm 82 preserves an older council scene, where the presiding deity condemns the other gods to die like mortals — whether that deity is El or Yahweh is debated.",
+          "content": "A much-discussed reading of Deuteronomy 32:8-9 (following 4QDeut-j) holds that Yahweh entered the Canaanite pantheon as one of El's sons, assigned to Israel as his inheritance. Whether El and Yahweh were originally distinct deities is itself disputed. Psalm 82 preserves an older council scene, where the presiding deity condemns the other gods to die like mortals — whether that deity is El or Yahweh is debated. Berlejung's poly-Yahwism thesis (2025) complicates the single-Yahweh frame further, arguing that the evidence points not to one Yahweh entering the pantheon but to several regionally distinct Yahwehs, each with its own profile, consolidated only late (see 6.6). It is a recent and contested reading.",
           "key_ideas": [
             "A much-discussed reading of Deut 32:8-9 (following 4QDeut-j) holds that Yahweh was one of El's sons, assigned to Israel — whether El and Yahweh were originally distinct is itself disputed",
             "Psalm 82 preserves an older council scene; whether the presiding deity is El or Yahweh is debated",
-            "'Baal' was originally a title meaning 'lord,' sometimes used for Yahweh"
+            "'Baal' was originally a title meaning 'lord,' sometimes used for Yahweh",
+            "Berlejung's poly-Yahwism thesis (2025) argues for several regionally distinct Yahwehs rather than one Yahweh entering the pantheon — recent and contested (see 6.6)"
           ],
           "key_sources": [
             "Deuteronomy 32:8-9 (4QDeut-j / LXX: 'sons of God'; MT: 'sons of Israel')",
             "Psalm 82",
             "Smith, The Early History of God (2nd ed. 2002)",
-            "Day, Yahweh and the Gods and Goddesses of Canaan (2002)"
+            "Day, Yahweh and the Gods and Goddesses of Canaan (2002)",
+            "Berlejung, YHWH's Diversity: A Lot of Names and No Iconography? (Mohr Siebeck, 2025)"
           ],
           "threads": [
             "afterlife",
@@ -564,20 +566,22 @@ window.ARC = {
         {
           "id": "6.6",
           "title": "The Archaeological Reality of Judahite Religion",
-          "content": "Archaeology reveals a diverse, syncretistic Yahwism: a network of shrines and cult places, Yahweh worshipped alongside Asherah — whether the goddess herself or a cult object is the question — and the worship of other gods. Arad's shrine stood inside a Judahite royal fortress, and its abolition at the end of the eighth century is itself interpreted. Tel Motza is a Judahite temple or ritual building beside an administrative complex, from a partial salvage excavation, so its status remains provisional. The Kuntillet 'Ajrud inscriptions, from a late-9th/early-8th-century Israelite outpost in northern Sinai with strong northern affinities, bless by 'Yahweh of Samaria/Teman and his asherah' — and whether the site was a shrine at all is disputed. Judean pillar figurines probably depict a female divine or fertility figure, but identifying them with Asherah is an unproven hypothesis.",
+          "content": "Archaeology reveals a diverse, syncretistic Yahwism: a network of shrines and cult places, Yahweh worshipped alongside Asherah — whether the goddess herself or a cult object is the question — and the worship of other gods. Arad's shrine stood inside a Judahite royal fortress, and its abolition at the end of the eighth century is itself interpreted. Tel Motza is a Judahite temple or ritual building beside an administrative complex, from a partial salvage excavation, so its status remains provisional. The Kuntillet 'Ajrud inscriptions, from a late-9th/early-8th-century Israelite outpost in northern Sinai with strong northern affinities, bless by 'Yahweh of Samaria/Teman and his asherah' — and whether the site was a shrine at all is disputed. Judean pillar figurines probably depict a female divine or fertility figure, but identifying them with Asherah is an unproven hypothesis. Berlejung's poly-Yahwism thesis (2025) reads the regional formulas more strongly: locally distinct Yahwehs — a Yahweh of Samaria, a Yahweh of Teman — each with its own theological profile, consolidated into one only late, which would make Deuteronomy 6:4 ('Yahweh is one') a document of that consolidation rather than the birth of monotheism. The thesis is recent and contested; the standard model still has one Yahweh developing.",
           "key_ideas": [
             "Arad's shrine stood inside a Judahite royal fortress — its abolition at the end of the 8th c. is itself interpreted",
             "Tel Motza is a Judahite temple or ritual building beside an administrative complex, from a partial salvage excavation, so its status remains provisional",
             "Kuntillet 'Ajrud — a late-9th/early-8th-c. Israelite outpost in northern Sinai, not Judah, and not necessarily a shrine — blesses by 'Yahweh of Samaria/Teman and his asherah'",
             "Whether 'his asherah' means the goddess (Day, Hadley, Dever), a sacred tree/pole symbol or cult object (Sass, Puech, Aḥituv), or a middle reading (Hendel) is debated",
-            "Judean pillar figurines probably depict a female divine/fertility figure, but identifying them with Asherah is an unproven hypothesis; Kletter's critique is the standard one"
+            "Judean pillar figurines probably depict a female divine/fertility figure, but identifying them with Asherah is an unproven hypothesis; Kletter's critique is the standard one",
+            "Berlejung's poly-Yahwism thesis (2025) reads the regional formulas as locally distinct Yahwehs — Yahweh of Samaria, Yahweh of Teman — consolidated into one only late, with Deuteronomy 6:4 as a document of consolidation; recent and contested"
           ],
           "key_sources": [
             "Aharoni, 'Arad: Its Inscriptions and Temple,' BA 31 (1968); Herzog, 'The Fortress Mound at Tel Arad,' Tel Aviv 29 (2002)",
             "Kisilevitz, 'The Iron IIA Judahite Temple at Tel Moza,' Tel Aviv 42 (2015): 147-164",
             "Meshel, Kuntillet 'Ajrud (Horvat Teman) (2012); Smoak & Schniedewind, 'Religion at Kuntillet 'Ajrud,' Religions 10/3 (2019)",
             "Kletter, The Judean Pillar-Figurines and the Archaeology of Asherah (BAR Int. Series 636, 1996)",
-            "Ussishkin, The Conquest of Lachish by Sennacherib (1982)"
+            "Ussishkin, The Conquest of Lachish by Sennacherib (1982)",
+            "Berlejung, YHWH's Diversity: A Lot of Names and No Iconography? (Mohr Siebeck, 2025)"
           ],
           "threads": [
             "mystical"
