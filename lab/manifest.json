@@ -1,0 +1,93 @@
+{
+  "schema": 1,
+  "version": "v1-8b32f5c",
+  "updated": "2026-12-27",
+  "files": {
+    "audio/where-zealot-overreaches-gemini-charon.mp3": {
+      "bytes": 14815245
+    },
+    "audio/sample-01-gemini-charon.mp3": {
+      "bytes": 1781805
+    },
+    "audio/sample-02-minimax-hd-deepgentleman.mp3": {
+      "bytes": 1694580
+    },
+    "audio/sample-03-inworld-dennis.mp3": {
+      "bytes": 1372032
+    },
+    "audio/sample-04-grok-sal.mp3": {
+      "bytes": 1501056
+    },
+    "audio/sample-05-elevenlabs-v3-drew.mp3": {
+      "bytes": 1790580
+    }
+  },
+  "experiments": [
+    {
+      "id": "tts-zealot",
+      "number": "001",
+      "title": "Script → audio: Where Zealot Overreaches",
+      "date": "2026-12-27",
+      "kind": "TTS / workflow",
+      "status": "complete",
+      "summary": "Turned the 12-minute Zealot script into audio with Replicate TTS — five voices on the same opening excerpt, one full render (12:20), a listening page, and this app.",
+      "tags": [
+        "tts",
+        "audio",
+        "replicate",
+        "workflow"
+      ],
+      "clips": [
+        {
+          "id": "zealot-full",
+          "title": "Where Zealot Overreaches — full read",
+          "sub": "Gemini 3.8 Flash TTS · voice Charon · 12,188 chars",
+          "src": "audio/where-zealot-overreaches-gemini-charon.mp3",
+          "dur": "12:20",
+          "published": true
+        },
+        {
+          "id": "sample-01-gemini",
+          "title": "Sample 01 — Gemini 3.8 Flash TTS",
+          "sub": "voice Charon · informative · the 1,623-char excerpt",
+          "src": "audio/sample-01-gemini-charon.mp3",
+          "dur": "1:29",
+          "published": true
+        },
+        {
+          "id": "sample-02-minimax",
+          "title": "Sample 02 — MiniMax Speech 2.8 HD",
+          "sub": "voice English_Deep-VoicedGentleman · same excerpt",
+          "src": "audio/sample-02-minimax-hd-deepgentleman.mp3",
+          "dur": "1:46",
+          "published": true
+        },
+        {
+          "id": "sample-03-inworld",
+          "title": "Sample 03 — Inworld Realtime TTS 2",
+          "sub": "voice Dennis · same excerpt",
+          "src": "audio/sample-03-inworld-dennis.mp3",
+          "dur": "1:26",
+          "published": true
+        },
+        {
+          "id": "sample-04-grok",
+          "title": "Sample 04 — xAI Grok TTS",
+          "sub": "voice sal · same excerpt",
+          "src": "audio/sample-04-grok-sal.mp3",
+          "dur": "1:34",
+          "published": true
+        },
+        {
+          "id": "sample-05-elevenlabs",
+          "title": "Sample 05 — ElevenLabs v3",
+          "sub": "voice Drew · same excerpt",
+          "src": "audio/sample-05-elevenlabs-v3-drew.mp3",
+          "dur": "1:52",
+          "published": true
+        }
+      ],
+      "doc": "<h2>The question</h2><p>Can a finished podcast-style script become listenable audio with a small, repeatable, offline-friendly workflow — and which model and voice should carry it?</p><ul class=\"tight\"><li>Which Replicate TTS model is the right default (quality vs. cost vs. length limits)?</li><li>What does a full 12-minute script actually cost?</li><li>How do you go from a Markdown script to a clean MP3 without reading headings, stage directions, or end notes aloud?</li></ul><h2>The workflow map</h2><div class=\"diagram\"><svg viewBox=\"0 0 360 634\" role=\"img\" aria-label=\"Workflow map. 1 question, 2 research, 3 vault entry, 4 script, 5 render, 6 audio, 7 record, 8 Lab app.\" xmlns=\"http://www.w3.org/2000/svg\"><defs><marker id=\"arr\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"7\" markerHeight=\"7\" orient=\"auto-start-reverse\"><path d=\"M0,0 L10,5 L0,10 z\" fill=\"#c75d3a\"/></marker></defs><g font-family=\"Georgia, serif\" fill=\"#1a1614\"><rect x=\"16\" y=\"14\" width=\"328\" height=\"56\" rx=\"12\" fill=\"#e8dfcc\" stroke=\"#d4c8b0\"/><text x=\"30\" y=\"31\" font-family=\"Consolas, monospace\" font-size=\"9\" letter-spacing=\"1.2\" fill=\"#c75d3a\">01 · QUESTION</text><text x=\"30\" y=\"48\" font-size=\"15\">David’s read + the question</text><text x=\"30\" y=\"62\" font-family=\"Consolas, monospace\" font-size=\"9.5\" fill=\"#5a534b\">Zealot · why did it land? · where does it overreach?</text><line x1=\"180\" y1=\"70\" x2=\"180\" y2=\"90\" stroke=\"#c75d3a\" stroke-width=\"1.6\" marker-end=\"url(#arr)\"/><rect x=\"16\" y=\"92\" width=\"328\" height=\"56\" rx=\"12\" fill=\"#e8dfcc\" stroke=\"#d4c8b0\"/><text x=\"30\" y=\"109\" font-family=\"Consolas, monospace\" font-size=\"9\" letter-spacing=\"1.2\" fill=\"#c75d3a\">02 · RESEARCH</text><text x=\"30\" y=\"126\" font-size=\"15\">Reviews, critiques, Wikipedia</text><text x=\"30\" y=\"140\" font-family=\"Consolas, monospace\" font-size=\"9.5\" fill=\"#5a534b\">SearXNG → Ehrman · Martin · Evans · JRB · Shenvi</text><line x1=\"180\" y1=\"148\" x2=\"180\" y2=\"168\" stroke=\"#c75d3a\" stroke-width=\"1.6\" marker-end=\"url(#arr)\"/><rect x=\"16\" y=\"170\" width=\"328\" height=\"56\" rx=\"12\" fill=\"#e8dfcc\" stroke=\"#d4c8b0\"/><text x=\"30\" y=\"187\" font-family=\"Consolas, monospace\" font-size=\"9\" letter-spacing=\"1.2\" fill=\"#c75d3a\">03 · VAULT ENTRY</text><text x=\"30\" y=\"204\" font-size=\"15\">07-study-library/zealot-aslan/</text><text x=\"30\" y=\"218\" font-family=\"Consolas, monospace\" font-size=\"9.5\" fill=\"#5a534b\">README · core-ideas · sources · supporting research</text><line x1=\"180\" y1=\"226\" x2=\"180\" y2=\"246\" stroke=\"#c75d3a\" stroke-width=\"1.6\" marker-end=\"url(#arr)\"/><rect x=\"16\" y=\"248\" width=\"328\" height=\"56\" rx=\"12\" fill=\"#e8dfcc\" stroke=\"#d4c8b0\"/><text x=\"30\" y=\"265\" font-family=\"Consolas, monospace\" font-size=\"9\" letter-spacing=\"1.2\" fill=\"#c75d3a\">04 · SCRIPT</text><text x=\"30\" y=\"282\" font-size=\"15\">where-zealot-overreaches.md</text><text x=\"30\" y=\"296\" font-family=\"Consolas, monospace\" font-size=\"9.5\" fill=\"#5a534b\">2,240 words · voice guides · 3 overreaches · end notes</text><line x1=\"180\" y1=\"304\" x2=\"180\" y2=\"324\" stroke=\"#c75d3a\" stroke-width=\"1.6\" marker-end=\"url(#arr)\"/><rect x=\"16\" y=\"326\" width=\"328\" height=\"56\" rx=\"12\" fill=\"#e8dfcc\" stroke=\"#d4c8b0\"/><text x=\"30\" y=\"343\" font-family=\"Consolas, monospace\" font-size=\"9\" letter-spacing=\"1.2\" fill=\"#c75d3a\">05 · RENDER</text><text x=\"30\" y=\"360\" font-size=\"15\">generate_audio.py · Replicate TTS</text><text x=\"30\" y=\"374\" font-family=\"Consolas, monospace\" font-size=\"9.5\" fill=\"#5a534b\">caps + pricing from the API · excerpt 1,623 chars</text><line x1=\"180\" y1=\"382\" x2=\"180\" y2=\"402\" stroke=\"#c75d3a\" stroke-width=\"1.6\" marker-end=\"url(#arr)\"/><rect x=\"16\" y=\"404\" width=\"328\" height=\"56\" rx=\"12\" fill=\"#e8dfcc\" stroke=\"#d4c8b0\"/><text x=\"30\" y=\"421\" font-family=\"Consolas, monospace\" font-size=\"9\" letter-spacing=\"1.2\" fill=\"#c75d3a\">06 · AUDIO</text><text x=\"30\" y=\"438\" font-size=\"15\">5 samples + the full render (12:20)</text><text x=\"30\" y=\"452\" font-family=\"Consolas, monospace\" font-size=\"9.5\" fill=\"#5a534b\">Gemini Charon · MiniMax HD · Inworld · Grok · ElevenLabs</text><line x1=\"180\" y1=\"460\" x2=\"180\" y2=\"480\" stroke=\"#c75d3a\" stroke-width=\"1.6\" marker-end=\"url(#arr)\"/><rect x=\"16\" y=\"482\" width=\"328\" height=\"56\" rx=\"12\" fill=\"#e8dfcc\" stroke=\"#d4c8b0\"/><text x=\"30\" y=\"499\" font-family=\"Consolas, monospace\" font-size=\"9\" letter-spacing=\"1.2\" fill=\"#c75d3a\">07 · RECORD</text><text x=\"30\" y=\"516\" font-size=\"15\">experiment.md + this workflow map</text><text x=\"30\" y=\"530\" font-family=\"Consolas, monospace\" font-size=\"9.5\" fill=\"#5a534b\">files looked at · artifacts · numbers · listen-for</text><line x1=\"180\" y1=\"538\" x2=\"180\" y2=\"558\" stroke=\"#c75d3a\" stroke-width=\"1.6\" marker-end=\"url(#arr)\"/><rect x=\"16\" y=\"560\" width=\"328\" height=\"56\" rx=\"12\" fill=\"#1a1614\" stroke=\"#1a1614\"/><text x=\"30\" y=\"577\" font-family=\"Consolas, monospace\" font-size=\"9\" letter-spacing=\"1.2\" fill=\"#c75d3a\">08 · LAB APP</text><text x=\"30\" y=\"594\" font-size=\"15\" fill=\"#f4ede0\">ThoughtFire Lab — offline</text><text x=\"30\" y=\"608\" font-family=\"Consolas, monospace\" font-size=\"9.5\" fill=\"#c4b8a5\">Experiments → detail → audio · Clips published</text></g></svg><p class=\"caption\">Never an output without the map. A pipeline you can redraw is a pipeline you can repeat.</p></div><h2>What the agent did</h2><ol class=\"steps\"><li><strong>Research → vault entry.</strong> Searched the web for the book’s thesis and its critics, read the Wikipedia article and its Reception section, the Ehrman blog series, the <em>Jewish Review of Books</em> review, Shenvi’s short review. Built <code>07-study-library/zealot-aslan/</code> (README, core-ideas, sources-mentioned, supporting-research) and carried the Zealot portrait into the arc (10.1, 11.11) as an attributed, criticized reading.</li><li><strong>Script.</strong> Read the voice guides (<code>voice-and-tone.md</code>, <code>writing-like-david.md</code>) before writing. Wrote <code>05-content/drafts/where-zealot-overreaches.md</code> — 2,240 spoken words: the program, the cover-up, the founder — plus what holds, the habit, and two questions to carry. End notes kept out of the spoken text.</li><li><strong>Model research + tooling.</strong> Pulled model slugs from the Replicate TTS collection; queried the API for each model’s input schema and character cap; scraped each model page’s billing config for prices and voices. Wrote <code>~/tools/replicate/generate_audio.py</code> — markdown stripping, automatic chunking per cap, ffmpeg join/convert, <code>--voice</code>, <code>--style</code>, <code>--emotion</code>, <code>--start-at</code>/<code>--until</code>, <code>--estimate</code>, <code>--list-voices</code>.</li><li><strong>Render.</strong> Extracted a 1,623-char excerpt for a like-for-like voice comparison and rendered it in five models (Gemini/Charon, MiniMax HD/English_Deep-VoicedGentleman, Inworld/Dennis, Grok/sal, ElevenLabs v3/Drew). Rendered the full spoken script with Gemini/Charon in one request → 12:20 MP3.</li><li><strong>Listening page (QA).</strong> Built <code>05-content/drafts/audio/index.html</code> — the full render, the five samples, the excerpt text, the price table, the commands, what to listen for. Checked at 390px and 1280px in Chrome DevTools; all six audio files reported the right durations.</li><li><strong>This record + the app.</strong> Wrote this experiment doc with the map, then built ThoughtFire Lab — offline experiments list, detail view with this record, audio clips with a persistent mini-player, and Clips for published audio.</li></ol><h2>Files looked at</h2><ul class=\"tight small\"><li><code>davidjivan/07-study-library/zealot-aslan/</code> — the vault entry this builds on</li><li><code>davidjivan/07-study-library/esoterica-christian-origins/historical-jesus.md</code> — the apocalyptic-preacher counterweight</li><li><code>davidjivan/07-study-library/arc-v6.json</code>, <code>arc-v6-claim-audit.md</code>, <code>scholarship-arc-later-chapters.md</code> — the arc and its audit</li><li><code>davidjivan/00-identity/voice-and-tone.md</code>, <code>writing-like-david.md</code> — how the script had to sound</li><li><code>davidjivan/05-content/drafts/where-zealot-overreaches.md</code> — the script</li><li><code>~/knowledge/infrastructure/REPLICATE-GUIDE.md</code> — Replicate token + model workflow</li><li><code>~/tools/replicate/generate.py</code>, <code>README.md</code> — the image CLI the audio CLI follows</li><li><code>~/.config/opencode/AGENTS.md</code> — global Replicate section (updated for speech)</li><li>Web: Wikipedia <em>Zealot</em> (thesis + Reception), Ehrman blog, <em>Jewish Review of Books</em>, Shenvi, Wharton</li></ul><h2>Artifacts</h2><ul class=\"tight small\"><li><code>davidjivan/05-content/drafts/where-zealot-overreaches.md</code> — script (commit 714165d)</li><li><code>~/tools/replicate/generate_audio.py</code> — TTS CLI + docs (<code>REPLICATE-GUIDE.md</code>, commit e8e63e7)</li><li><code>davidjivan/05-content/drafts/audio/</code> — 6 MP3s (local, gitignored) + <code>index.html</code> (commit a87d897)</li><li><code>davidjivan/07-study-library/zealot-aslan/</code> — vault entry + arc pass (commit 11b35f0)</li><li><code>thoughtfire-lab/experiments/tts-zealot/experiment.md</code> — this record</li><li><code>studio.thoughtfire.lab</code> — ThoughtFire Lab app</li></ul><h2>Numbers</h2><table><thead><tr><th>Item</th><th>Value</th></tr></thead><tbody><tr><td>Script (spoken)</td><td>2,240 words · 12,188 chars (14,141 with end notes)</td></tr><tr><td>Excerpt (samples)</td><td>1,623 chars · 297 words</td></tr><tr><td>Full render</td><td>12:20 · 14.8 MB MP3 · one request · ≈ $0.15–0.45</td></tr><tr><td>Five samples</td><td>1:26–1:52 each · ≈ $0.02–0.17 each</td></tr><tr><td>Whole test (list)</td><td>≈ $0.50–1.00</td></tr><tr><td>Best-quality option</td><td>MiniMax Speech 2.8 HD · ≤ ~$1.25 full script</td></tr></tbody></table><h2>What we’re listening for</h2><ul class=\"tight\"><li>Which voice sounds like someone thinking out loud with you — not a narrator performing.</li><li>Does Gemini/Charon hold a 12-minute monologue steady through the two question sections and the closing line?</li><li>Does the calm informative register beat the deep-voiced one for this script, or the other way round?</li><li>Natural pace differences: 1:26 (Inworld) to 1:52 (ElevenLabs) on the same 297 words.</li></ul><h2>Next</h2><ul class=\"tight\"><li>Pick a voice from the five samples (or the full render).</li><li>Optional: full render in the winning model; optional MiniMax voice-clone pass.</li><li>Publish the chosen clip to Clips (all six are published by default; toggle per clip above).</li></ul>"
+    }
+  ]
+}
