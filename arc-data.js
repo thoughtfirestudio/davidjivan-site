@@ -1657,6 +1657,10 @@ window.ARC = {
         "answer": "Syncretistic in much of the archaeological record — Yahweh worshipped alongside other deities, with Asherah devotion argued from the inscriptions and figurines (though 'his asherah' may mean a cult object); the 'pure monotheism' of the biblical text is the later ideal."
       },
       {
+        "question": "Was there only one Yahweh?",
+        "answer": "Not in the conceptions people actually held: the inscriptions and archaeology point to distinct regional conceptions of Yahweh — a Yahweh of Samaria, a Yahweh of Teman — each with its own theological profile, consolidated into one only late (Berlejung's poly-Yahwism thesis, 2025 — recent and contested). On that reading 'Yahweh is one' (Deut 6:4) is a document of that consolidation rather than the birth of monotheism."
+      },
+      {
         "question": "What role did ecstatic experience play?",
         "answer": "Cannabis residue on an altar at the Arad shrine shows a psychoactive substance in Judah's cult; the excavators read it as deliberate use to stimulate ecstasy as part of cultic ceremonies — their interpretation (Arie, Rosen & Namdar, Tel Aviv 47/1, 2020), not a demonstrated finding."
       },
