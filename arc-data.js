@@ -1083,17 +1083,19 @@ window.ARC = {
         {
           "id": "10.1",
           "title": "Jesus: The Apocalyptic Preacher",
-          "content": "Jesus was a Galilean Jew who lived in the context of Second Temple apocalypticism. He proclaimed the Kingdom of God and used the title 'Son of Man' to refer to himself as the heavenly judge. The title echoes Daniel 7; some scholars argue the Enochic tradition stands behind it, but the phrase is also ordinary Aramaic.",
+          "content": "Jesus was a Galilean Jew who lived in the context of Second Temple apocalypticism. He proclaimed the Kingdom of God and used the title 'Son of Man' to refer to himself as the heavenly judge. The title echoes Daniel 7; some scholars argue the Enochic tradition stands behind it, but the phrase is also ordinary Aramaic. A popular modern version of the political reading — Reza Aslan's Zealot (2013) — casts Jesus as a peasant revolutionary whose 'kingdom of God' was a call for regime change and whose execution was Rome's answer to a would-be 'King of the Jews'. The book's details and its 'zealot' label drew sharp criticism from scholars (Ehrman, Evans, Martin); the revolutionary program goes beyond the apocalyptic-preacher majority it builds on.",
           "key_ideas": [
             "Jesus was an apocalyptic Jewish preacher",
             "He proclaimed the Kingdom of God",
-            "He used the title 'Son of Man' — it echoes Daniel 7; some scholars argue the Enochic tradition stands behind it, but the phrase is also ordinary Aramaic"
+            "He used the title 'Son of Man' — it echoes Daniel 7; some scholars argue the Enochic tradition stands behind it, but the phrase is also ordinary Aramaic",
+            "Reza Aslan's Zealot (2013) is the popular political-revolutionary portrait — a peasant revolutionary whose 'kingdom of God' meant regime change; criticized for historical errors and an outdated thesis (Ehrman, Evans, Martin)"
           ],
           "key_sources": [
             "Mark; Matthew; Luke (the Synoptic Gospels)",
             "Daniel 7; 1 Enoch (the Similitudes)",
             "Sanders, The Historical Figure of Jesus (1993)",
-            "Allison, Jesus of Nazareth: Millenarian Prophet (1998)"
+            "Allison, Jesus of Nazareth: Millenarian Prophet (1998)",
+            "Aslan, Zealot: The Life and Times of Jesus of Nazareth (2013) — popular revolutionary portrait; critiques: Ehrman; Evans; Martin"
           ],
           "scholar_quotes": [],
           "threads": [],
@@ -1468,16 +1470,18 @@ window.ARC = {
         {
           "id": "11.11",
           "title": "The Jerusalem Church: The Road Not Taken",
-          "content": "The Jerusalem Church, led by James, represented a Torah-observant, Jewish-Christian tradition that was eventually marginalized — chiefly by the war with Rome and the shift toward gentile Christianity, rather than by Paul himself.",
+          "content": "The Jerusalem Church, led by James, represented a Torah-observant, Jewish-Christian tradition that was eventually marginalized — chiefly by the war with Rome and the shift toward gentile Christianity, rather than by Paul himself. A popular version of this split is Reza Aslan's Zealot (2013), which casts Paul as the founder of Christianity and James as the true heir; historians note that the Hellenistic-Pauline vs. Jewish-Jamesian binary repeats an older, largely rejected 19th-century picture (Martin).",
           "key_ideas": [
             "The Jerusalem Church was led by James",
             "It represented a Torah-observant, Jewish-Christian tradition",
-            "It was marginalized chiefly by the war with Rome and the shift toward gentile Christianity, rather than by Paul himself"
+            "It was marginalized chiefly by the war with Rome and the shift toward gentile Christianity, rather than by Paul himself",
+            "A popular version — Aslan's Zealot (2013) — casts Paul as the founder of Christianity and James as the true heir; scholars note the binary repeats an older, largely rejected 19th-century picture"
           ],
           "key_sources": [
             "Acts 15; Galatians 2:1-14",
             "Dunn, Unity and Diversity in the New Testament (1977)",
-            "Josephus, Antiquities 20.200 (the death of James)"
+            "Josephus, Antiquities 20.200 (the death of James)",
+            "Aslan, Zealot (2013) — popular Paul-as-founder / James-as-heir reading; critique: Martin (NYT, 2013)"
           ],
           "scholar_quotes": [],
           "threads": [],
